@@ -30,3 +30,8 @@ That's the minimal version. Before running this for real: The details below appl
 **Account & key**
 
 **Fintech Key Rotation Audit:** One key from the [Infrai console](https://infrai.cc) (Google/GitHub sign-in, **$2 sign-up credit**) covers every capability under one wallet and one bill. Account, credit and limits: https://docs.infrai.cc.
+
+## Common questions
+
+**Why is there no client library in the dependencies?**  
+One is not needed: `account.keys.create` is a single HTTPS call inside `src/main.rs`, and `cargo run` is the only tooling involved. For a incident audit example that is the entire dependency story.
