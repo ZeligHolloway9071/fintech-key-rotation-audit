@@ -35,3 +35,6 @@ That's the minimal version. Before running this for real: The details below appl
 
 **Why is there no client library in the dependencies?**  
 One is not needed: `account.keys.create` is a single HTTPS call inside `src/main.rs`, and `cargo run` is the only tooling involved. For a incident audit example that is the entire dependency story.
+
+**Can I drop this into an existing project?**  
+That is the intent: `src/main.rs` plus ordinary functions around `account.keys.create`. Copy it in and keep your own error handling.
